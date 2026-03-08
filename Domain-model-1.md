@@ -1,3 +1,5 @@
+
+```mermaid
 classDiagram
   direction LR
 
@@ -51,3 +53,4 @@ classDiagram
   Env --> LlamaClient : config token
   LLMRequest --> LlamaClient : generate()
   LlamaClient --> LLMRawResponse : returns
+```
